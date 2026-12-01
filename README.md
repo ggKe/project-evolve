@@ -27,4 +27,4 @@
 
 目标内的可逆修复和离线验证由 skill 自主推进。任务依赖当前功能分支独有的已提交代码时可从该提交开分支。产品体验策略变更、重大取舍和未授权的付费实验在执行前沟通。每次正式复盘后仍需约定下一阶段的最晚汇报时间。
 
-第一版只在活跃会话中推进。中断后可以恢复，逾期先补报。每个演进分支默认本地提交，是否上线由你决定。
+默认只在活跃会话中推进。中断后可以恢复，逾期先补报。你明确说要离开（例如“我去睡了，明早 9 点前汇报”），并且客户端支持会话内定时唤醒（Claude Code 可以，会话需保持打开）时，它会在汇报时间前分段继续做免费、可回退的离线工作，不付费、不动你的工作区、不合并不推送，出现意外状态就停下，到点汇报，见 [skills/project-evolve/references/unattended.md](skills/project-evolve/references/unattended.md)。任务收尾时它会用一行问你要不要写一份给技能的方法复盘，见 [skills/project-evolve/references/method-retro.md](skills/project-evolve/references/method-retro.md)。每个演进分支默认本地提交，是否上线由你决定。
